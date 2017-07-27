@@ -34,4 +34,16 @@ Exercise 47 introduces you to Automated Testing concept
 
 ### Advance
 
-Exercises 48, 49 help you upgrade your module you have made in Exercise 45
+Exercises 48, 49 help you upgrade your module you have made in Exercise 45 with advance features.
+
+Exercises 50, 51 introduce you to basic web programming, you will make your module you have made in exercise 45 to working on web
+
+### Capstone Projects
+
+Exercise 52 - the last exercise is a project you will use everythings you have learned so far to build a web game.
+
+### Advice From Author, Even more practices with command lines
+
+You should read `Advice from an Old Programmer` if you a new programmer
+
+There is a Appendix at the end of the book help you practise more with command line and terminal. 
