@@ -1,8 +1,8 @@
 - This repository is totally based on the book "[Learn Python the Hard way](https://learnpythonthehardway.org/)".
-- All the files in this repo are excercises from 1 through 52 of that book.
+- All the files in this repo are exercises from 1 through 52 of that book.
 - This is a wonderful book because it is not only a book with tutorials helps beginners can understand the basic of programming and python but helps them to build a mindset in working, studying.
 - This book also a good choice for those that were familiar with programming but still have confused in OOP concept.
 - The important is this book makes you work **hard** for one problem, also motivate, gives advices in programming.
 - The only downvote thing is that this book is not seperated to chapters.
-- This is a short book but all the excercises might make you work for a day to a week if you are new with programming.
+- This is a short book but all the exercises might make you work for a day to a week if you are new with programming.
 - Though this book is hard for those who are new to programing but it is a good start for them.
